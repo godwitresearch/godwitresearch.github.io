@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godwit Research | Quantitative research, Singapore</title>
+<meta name="description" content="Godwit Research is a quantitative research company in Singapore. We test systematic trading ideas and publish what we find, including the ones that fail.">
+<meta property="og:title" content="Godwit Research">
+<meta property="og:description" content="Small signals, long journeys. Quantitative research from Singapore.">
+<meta property="og:image" content="https://godwitresearch.github.io/og.png">
+<meta property="og:url" content="https://godwitresearch.github.io/">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    --ink: #111111; --paper: #FFFFFF; --muted: #5A5F66; --rule: #E3E3E3;
+    --accent: #E4572E; --accent-text: #C2431F;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #F2F2F2; --paper: #121416; --muted: #A3A8AE; --rule: #2A2E33; --accent-text: #EE7A55; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 17px/1.65 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 28px; }
+  header { padding: 56px 0 8px; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand svg { width: 64px; height: 46px; flex: none; }
+  .brand span { font: 600 15px/1 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; }
+  .hero { padding: 72px 0 64px; border-bottom: 1px solid var(--rule); }
+  h1 {
+    font: 400 clamp(40px, 7vw, 64px)/1.08 Georgia, "Iowan Old Style", "Times New Roman", serif;
+    letter-spacing: -.01em; margin: 0 0 22px;
+  }
+  h1 em { font-style: italic; color: var(--accent-text); }
+  .lede { font-size: 20px; color: var(--muted); max-width: 34em; margin: 0; }
+  .place { margin-top: 28px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  section { padding: 56px 0; border-bottom: 1px solid var(--rule); }
+  h2 { font: 400 28px/1.2 Georgia, "Iowan Old Style", "Times New Roman", serif; margin: 0 0 20px; }
+  p { margin: 0 0 16px; }
+  ol.method { list-style: none; counter-reset: m; padding: 0; margin: 8px 0 0; }
+  ol.method li { counter-increment: m; display: grid; grid-template-columns: 52px 1fr; padding: 18px 0; border-top: 1px solid var(--rule); }
+  ol.method li:first-child { border-top: 0; }
+  ol.method li::before { content: counter(m, decimal-leading-zero); font: 400 22px/1.4 Georgia, serif; color: var(--accent-text); }
+  ol.method b { display: block; font-weight: 600; }
+  ol.method span { color: var(--muted); }
+  ul.areas { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+  ul.areas li { padding: 14px 0; border-top: 1px solid var(--rule); }
+  ul.areas b { display: block; font-weight: 600; }
+  ul.areas span { color: var(--muted); font-size: 15px; }
+  ul.areas em { font-style: normal; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-text); margin-left: 6px; }
+  .markets { margin-top: 24px; color: var(--muted); font-size: 15px; }
+  @media (max-width: 620px) { ul.areas { grid-template-columns: 1fr; } }
+  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  .button {
+    display: inline-block; margin-top: 8px; padding: 12px 20px; border: 1px solid var(--ink);
+    text-decoration: none; font-weight: 600; font-size: 15px;
+  }
+  .button:hover { background: var(--ink); color: var(--paper); }
+  footer { padding: 40px 0 64px; font-size: 14px; color: var(--muted); }
+  footer p { max-width: 40em; }
+  @media (max-width: 520px) { body { font-size: 16px; } .hero { padding: 48px 0 44px; } section { padding: 44px 0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <svg viewBox="40 80 360 260" aria-hidden="true">
+        <g transform="translate(200 208) scale(1.08) translate(-214 -213)">
+          <path d="M 70 200 C 100 178, 160 162, 212 166 C 238 168, 250 156, 256 142 C 261 128, 280 122, 292 131 Q 336 124, 378 104 Q 340 134, 295 142 C 284 148, 276 158, 274 174 C 272 206, 252 236, 214 244 C 170 252, 118 236, 70 200 Z" fill="var(--ink)"/>
+          <path d="M 112 198 C 152 183, 200 181, 240 197" fill="none" stroke="var(--paper)" stroke-width="5" stroke-linecap="round"/>
+          <path d="M 200 243 L 194 322 M 220 241 L 228 322" stroke="var(--ink)" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <circle cx="279" cy="136" r="5" fill="var(--paper)"/>
+          <path d="M 292 131 Q 336 124, 378 104 Q 340 134, 295 142 Z" fill="var(--accent)"/>
+        </g>
+      </svg>
+      <span>Godwit Research</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Small signals, <em>long journeys.</em></h1>
+      <p class="lede">We test systematic trading ideas from academic papers, books and practitioners, and we publish what we find, including the ideas that fail.</p>
+      <p class="place">Quantitative research &middot; Singapore</p>
+    </div>
+
+    <section id="method">
+      <h2>How we test</h2>
+      <p>Most trading ideas look good in hindsight. Every idea we test has to clear the same five checks.</p>
+      <ol class="method">
+        <li><div><b>Rules first</b><span>The rule and the pass mark are written down before we see a result.</span></div></li>
+        <li><div><b>One look</b><span>Each idea is judged once. If we change the rule, it's a new test.</span></div></li>
+        <li><div><b>Placebo</b><span>The same trade on the wrong days has to lose. If it doesn't, we treat the effect as luck or market drift.</span></div></li>
+        <li><div><b>Costs on top</b><span>We add extra trading costs, and the result has to survive them.</span></div></li>
+        <li><div><b>Every test counted</b><span>Each test goes in a ledger, so a lucky result is weighed against everything else we tried.</span></div></li>
+      </ol>
+    </section>
+
+    <section id="areas">
+      <h2>What we research</h2>
+      <ul class="areas">
+        <li><b>Statistical arbitrage</b><span>Pairs, spreads and relative value between linked markets.</span></li>
+        <li><b>Event studies</b><span>What prices do around reports, filings and scheduled releases.</span></li>
+        <li><b>Calendar effects</b><span>Seasonal and day-of-month patterns, tested against placebo days.</span></li>
+        <li><b>Market structure</b><span>Regimes, trends and how markets behave in each.</span></li>
+        <li><b>Machine learning</b><span>Models held to the same tests as simple rules.</span></li>
+        <li><b>Execution costs</b><span>Spread, swap and slippage, and which ideas survive them.</span></li>
+        <li><b>Copy-trading research</b><span>Whether following other traders' records holds up.</span></li>
+        <li><b>Volatility and risk<em>In progress</em></b><span>Volatility timing, hedges and drawdown control.</span></li>
+        <li><b>Market microstructure<em>In progress</em></b><span>Order flow and intraday futures data.</span></li>
+        <li><b>Macro research<em>In progress</em></b><span>Rates, regimes and longer-term themes.</span></li>
+      </ul>
+      <p class="markets">Markets covered: equities, foreign exchange, futures, commodities and digital assets.</p>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+      <p>We post findings on our LinkedIn page first: what we tested, what held up and what didn't.</p>
+      <a class="button" href="https://www.linkedin.com/company/godwitresearch">Follow on LinkedIn</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Godwit Research trades only its own capital. We do not manage money for others or give trading advice. Nothing on this site is financial advice.</p>
+    <p>&copy; 2026 Godwit Research</p>
+  </footer>
+</div>
+</body>
+</html>
