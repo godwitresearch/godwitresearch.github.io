@@ -11,59 +11,7 @@
 <meta property="og:url" content="https://godwitresearch.github.io/">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<style>
-  :root {
-    --ink: #111111; --paper: #FFFFFF; --muted: #5A5F66; --rule: #E3E3E3;
-    --accent: #E4572E; --accent-text: #C2431F;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink: #F2F2F2; --paper: #121416; --muted: #A3A8AE; --rule: #2A2E33; --accent-text: #EE7A55; }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0; background: var(--paper); color: var(--ink);
-    font: 17px/1.65 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 28px; }
-  header { padding: 56px 0 8px; }
-  .brand { display: flex; align-items: center; gap: 14px; }
-  .brand svg { width: 64px; height: 46px; flex: none; }
-  .brand span { font: 600 15px/1 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; }
-  .hero { padding: 72px 0 64px; border-bottom: 1px solid var(--rule); }
-  h1 {
-    font: 400 clamp(40px, 7vw, 64px)/1.08 Georgia, "Iowan Old Style", "Times New Roman", serif;
-    letter-spacing: -.01em; margin: 0 0 22px;
-  }
-  h1 em { font-style: italic; color: var(--accent-text); }
-  .lede { font-size: 20px; color: var(--muted); max-width: 34em; margin: 0; }
-  .place { margin-top: 28px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
-  section { padding: 56px 0; border-bottom: 1px solid var(--rule); }
-  h2 { font: 400 28px/1.2 Georgia, "Iowan Old Style", "Times New Roman", serif; margin: 0 0 20px; }
-  p { margin: 0 0 16px; }
-  ol.method { list-style: none; counter-reset: m; padding: 0; margin: 8px 0 0; }
-  ol.method li { counter-increment: m; display: grid; grid-template-columns: 52px 1fr; padding: 18px 0; border-top: 1px solid var(--rule); }
-  ol.method li:first-child { border-top: 0; }
-  ol.method li::before { content: counter(m, decimal-leading-zero); font: 400 22px/1.4 Georgia, serif; color: var(--accent-text); }
-  ol.method b { display: block; font-weight: 600; }
-  ol.method span { color: var(--muted); }
-  ul.areas { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
-  ul.areas li { padding: 14px 0; border-top: 1px solid var(--rule); }
-  ul.areas b { display: block; font-weight: 600; }
-  ul.areas span { color: var(--muted); font-size: 15px; }
-  ul.areas em { font-style: normal; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-text); margin-left: 6px; }
-  .markets { margin-top: 24px; color: var(--muted); font-size: 15px; }
-  @media (max-width: 620px) { ul.areas { grid-template-columns: 1fr; } }
-  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
-  .button {
-    display: inline-block; margin-top: 8px; padding: 12px 20px; border: 1px solid var(--ink);
-    text-decoration: none; font-weight: 600; font-size: 15px;
-  }
-  .button:hover { background: var(--ink); color: var(--paper); }
-  footer { padding: 40px 0 64px; font-size: 14px; color: var(--muted); }
-  footer p { max-width: 40em; }
-  @media (max-width: 520px) { body { font-size: 16px; } .hero { padding: 48px 0 44px; } section { padding: 44px 0; } }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
@@ -88,6 +36,17 @@
       <p class="lede">We test systematic trading ideas from academic papers, books and practitioners, and we publish what we find, including the ideas that fail.</p>
       <p class="place">Quantitative research &middot; Singapore</p>
     </div>
+
+    <!-- GEN:strip -->
+    <section id="numbers" class="numbers">
+      <div class="tiles">
+        <div class="tile"><b>1,911</b><span>tests logged</span><small>2026-10-23 to 2026-12-11</small></div>
+        <div class="tile"><b>65</b><span>ideas registered</span><small>2026-11-17 to 2026-12-10</small></div>
+        <div class="tile"><b>0 of 58</b><span>judged ideas passed</span><small>so far</small></div>
+      </div>
+      <a class="more" href="research.html">See the charts behind these numbers</a>
+    </section>
+    <!-- /GEN:strip -->
 
     <section id="method">
       <h2>How we test</h2>
